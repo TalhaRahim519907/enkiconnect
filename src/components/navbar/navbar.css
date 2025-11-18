@@ -1,0 +1,392 @@
+.navbar {
+  background-color: var(--color-navbar);
+  height: var(---navbar-height);
+  display: flex;
+  justify-content: center;
+  padding: 0;
+  overflow: hidden;
+}
+
+.navbarContainer {
+  height: 100%;
+  width: 100%;
+  max-width: 1450px;
+  display: flex;
+  align-items: center;
+}
+
+.navbarLeft {
+  flex: 25%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.navbarCenter {
+  flex: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+}
+
+.navbarRight {
+  flex: 25%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.navbarLeftLogo {
+  color: var(--color-text-main);
+  font-weight: 400;
+  font-size: 21px;
+  cursor: pointer;
+}
+
+.navbarCenterItem {
+  color: var(--color-text-main);
+  font-weight: 400;
+  font-size: 21px;
+  margin: 0 35px;
+  white-space: nowrap;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.navbarCenterItem:hover,
+.navbarRightItem:hover,
+.navbarRightButton:hover,
+.navbarCenterLink:hover {
+  -webkit-transform: scale(1.05);
+  -moz-transform: scale(1.05);
+  -o-transform: scale(1.05);
+  transform: scale(1.05);
+}
+
+.navbarCenterItem:active,
+.navbarRightItem:active,
+.navbarRightButton:active,
+.navbarCenterLink:active {
+  -webkit-transform: scale(1.08);
+  -moz-transform: scale(1.08);
+  -o-transform: scale(1.08);
+  transform: scale(1.08);
+}
+
+.navbarRightItem {
+  color: var(--color-text-main);
+  font-weight: 500;
+  font-size: 15px;
+  white-space: nowrap;
+  margin-right: 18px;
+  cursor: pointer;
+}
+
+.navbarRightButton {
+  padding: 17px 45px;
+  border: 2px solid #ffffff;
+  border-radius: 28px;
+  cursor: pointer;
+  color: var(--color-text-main);
+  font-weight: 500;
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+.navbarLogo {
+  width: 92%;
+}
+
+.navbarMobileButton {
+  display: none;
+}
+.MobileDN {
+  display: none;
+}
+.navbarMobile {
+  display: none;
+}
+
+.navbarMobileContainer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 150px;
+  width: 100%;
+  z-index: -1;
+  overflow: hidden;
+  transition: z-index 1s linear;
+}
+
+.navbarMobileContainerActive {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  z-index: 999;
+  overflow: hidden;
+}
+
+.join {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 70vw;
+  background-color: #272f34;
+  border-radius: 12px;
+  padding: 20px;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 60px;
+}
+
+.joinHeader {
+  color: white;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.joinSubHeader {
+  color: white;
+  font-size: 22px;
+  text-align: center;
+}
+
+.joinInputContainer {
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.joinInputText {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.joinInputContainer {
+  margin-bottom: 20px;
+}
+
+.joinInputField {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.joinInput {
+  width: 100%;
+  border-radius: 8px;
+  padding: 10px;
+  height: 35px;
+  text-decoration: none;
+  border: none;
+  background-color: #1b2125;
+  color: white;
+}
+
+.valid {
+  border: 1px solid red;
+}
+
+.joinButton {
+  width: calc(100% - 30px);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #3f6ff9;
+  padding: 15px;
+  cursor: pointer;
+  color: white;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.joinInput:focus {
+  outline: none;
+}
+
+.joinCloseIcon {
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+}
+
+.joinClose {
+  cursor: pointer;
+}
+
+@media only screen and (max-width: 1100px) {
+  .sm-mb-2 {
+    margin-bottom: 30px;
+  }
+
+  .navbar {
+    justify-content: flex-end;
+    align-items: center;
+    overflow: hidden;
+  }
+  .navbarMobileButton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .navbarContainer {
+    display: none;
+  }
+
+  .navbarMenu {
+    z-index: 999;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-end;
+    width: 100vw;
+    height: 200%;
+    position: absolute;
+    top: 0;
+    right: -120%;
+    opacity: 1;
+    transition: all 0.5s ease;
+    overflow: hidden;
+  }
+
+  .navbarMenuContainer {
+    background-color: var(--color-box);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    width: 100vw;
+    min-width: 300px;
+  }
+
+  .navbarMenu.active {
+    top: 0;
+    right: 0;
+    opacity: 1;
+    transition: all 0.5s ease;
+  }
+
+  .navbarMobileTop {
+    display: flex;
+    width: 100%;
+    min-height: 80px;
+  }
+
+  .navbarCenterIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .navbarMobileLogoSize {
+    width: 35vw;
+    height: auto;
+  }
+
+  .CloseIcon {
+    padding: 15px;
+  }
+
+  .navbarMobileTopLeft {
+    flex: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0 30px;
+  }
+
+  .navbarMobileTopRight {
+    flex: 70%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    color: var(--color-text-main);
+    font-weight: 400;
+    font-size: 21px;
+  }
+
+  .menuOpen {
+    margin-left: 30px;
+    font-weight: 600;
+  }
+
+  .navbarMobileMain {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 60px;
+  }
+
+  .navbarCenterLink {
+    text-transform: uppercase;
+    color: var(--color-text-main);
+    font: normal;
+    font-weight: 600;
+    font-size: 16px;
+    margin: 10px 0;
+    text-align: center;
+    text-decoration: none;
+  }
+
+  .navbarLinksContainer {
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+  .navbarLinksContainerWrapper {
+    display: flex;
+    grid-row-gap: 10px;
+    grid-column-gap: 0px;
+    margin: 0 20px;
+  }
+  .navbarMobile {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    justify-content: flex-start;
+  }
+
+  .navbar {
+    height: 80px;
+  }
+
+  .navbarLogo {
+    max-width: 100px;
+  }
+}
+
+@media only screen and (max-width: 670px) {
+  .navbar {
+    padding: 0 20px;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .navbarLogo {
+    width: 85%;
+  }  
+}
+
+@media only screen and (max-width: 600px) {
+  .joinInputContainer {
+    width: 100%;
+  }
+  .join {
+    width: 85vw;
+  }
+}

@@ -1,0 +1,162 @@
+/* Container needed to position the button. Adjust the width as needed */
+.imageContainer {
+  position: relative;
+  width: 100%;
+}
+
+.imageContainer img {
+  width: 100%;
+  height: auto;
+}
+
+.imageContainer .subscribe {
+  position: absolute;
+  left: 20%;
+  top: 51%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+}
+.imageContainer .subscribe .subscribeTd {
+  align-items: center;
+  font-size: 22px;
+  border: none;
+  border-radius: 10px;
+  padding: 1.4rem 2rem;
+}
+
+.imageContainer .subscribeInput {
+  color: #000000;
+}
+
+.imageContainer .subscribeButton {
+  cursor: pointer;
+  background-color: var(--color-main);
+  color: var(--color-text-main);
+}
+.imageContainer .subscribeInput:focus {
+  border: none;
+  box-shadow: none;
+  outline: none;
+}
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.popup-box {
+  background: #fff;
+  padding: 20px 25px;
+  border-radius: 10px;
+  text-align: center;
+  min-width: 250px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+.popup-box p {
+  margin-bottom: 15px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.popup-box button {
+  padding: 8px 18px;
+  border: none;
+  background: #007bff;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+@media only screen and (max-width: 1625px) {
+  .imageContainer .subscribe {
+    left: 22%;
+  }
+}
+@media only screen and (max-width: 1400px) {
+  .imageContainer .subscribe {
+    left: 24.5%;
+  }
+  .imageContainer .subscribe .subscribeTd {
+    font-size: 20px;
+    padding: 0.9rem 1.7rem;
+  }
+}
+
+@media only screen and (max-width: 1150px) {
+  .imageContainer .subscribe {
+    left: 26%;
+  }
+  .imageContainer .subscribe .subscribeTd {
+    font-size: 19px;
+    padding: 0.8rem 1.4rem;
+  }
+
+}
+
+@media only screen and (max-width: 1000px) {
+  .imageContainer .subscribe {
+    left: 27%;
+  }
+  .imageContainer .subscribe .subscribeTd {
+    font-size: 18px;
+    padding: 0.7rem 1.3rem;
+  }
+}
+
+@media only screen and (max-width: 800px) {
+  .imageContainer .subscribe {
+    left: 28%;
+    top: 50%;
+  }
+  .imageContainer .subscribe .subscribeTd {
+    font-size: 16px;
+    padding: 0.6rem 1rem;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .imageContainer .subscribe {
+    left: 40%;
+    top: 75%;
+  }
+  .imageContainer .subscribe .subscribeTd {
+    font-size: 18px;
+    padding: 0.9rem 1.4rem;
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  .imageContainer .subscribe {
+    left: 45%;
+  }
+  .imageContainer .subscribe .subscribeTd {
+    font-size: 17px;
+    padding: 0.7rem 1.4rem;
+  }
+}
+
+
+@media only screen and (max-width: 500px) {
+  .imageContainer .subscribe {
+    left: 50%;
+  }
+  .imageContainer .subscribe .subscribeTd {
+    font-size: 16px;
+    padding: 0.6rem 1rem;
+  }
+}
+
+@media only screen and (max-width: 398px) {
+  .imageContainer .subscribe {
+    left: 52%;
+  }
+  .imageContainer .subscribe .subscribeTd {
+    font-size: 15px;
+    padding: 0.4rem 0.5rem;
+  }
+}

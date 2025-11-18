@@ -1,0 +1,261 @@
+.blogContainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-column-gap: 50px;
+  margin-top: 100px;
+}
+.gridContainer {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  column-gap: 50px;
+
+}
+.gridItem {
+  padding: 20px;
+  font-size: 30px;
+  text-align: center;
+}
+
+.infoBarItem {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  border-radius: 8px;
+  padding: 20px;
+  position: relative;
+  width: 352px;
+  height: 217px;
+  margin-bottom: 33px;
+}
+
+.blogBCImage {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  border-radius: 15px;
+}
+
+.infoBarItemTitle {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.infoBarItemTitleText {
+  color: white;
+  font-size: 18px;
+  font-weight: 400;
+  opacity: 0.5;
+}
+
+.infoBarItemTitleBox {
+  width: 35px;
+  height: 35px;
+  background-color: #3f4e54;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.infoBarItemTextContainer {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: column;
+  max-width: 90%;
+}
+
+.infoBarItemText {
+  color: var(--color-text-main);
+  font-weight: 400;
+  font-size: 24px;
+  text-align: left;
+  max-width: 380px;
+}
+
+.blogTextSmaller {
+  font-size: 18px;
+}
+
+.infoBarItemTextSub {
+  color: white;
+  font-size: 14px;
+  font-weight: 300;
+  opacity: 0.5;
+  margin-top: 20px;
+}
+
+.infoBarItemTextLearn {
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.infoBarItemTextLearn:hover {
+  transform: scale(1.05);
+  -webkit-transform: scale(1.05);
+}
+
+.infoBarItemTextLearn:active {
+  transform: scale(1.08);
+  -webkit-transform: scale(1.08);
+}
+
+.blogWrapper {
+  margin-top: 20px;
+  display: flex;
+  gap: 40px;
+}
+
+.blogLeft {
+  flex: 60%;
+}
+
+.blogRight {
+  flex: 40%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.blogTitle {
+  margin-top: 20px;
+  color: white;
+  font-weight: 600;
+  font-size: 41px;
+  width: 80%;
+  margin-bottom: 20px;
+}
+
+.blogText {
+  width: 80%;
+  font-size: 18px;
+  font-weight: normal;
+  color: white;
+  opacity: 0.5;
+}
+
+.blogButton {
+  width: max-content;
+  margin-top: 20px;
+  background-color: #0071e3;
+  color: white;
+  font-style: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 25px;
+  border-radius: 28px;
+  cursor: pointer;
+}
+
+.blogButton:hover {
+  -webkit-transform: scale(1.05);
+  -moz-transform: scale(1.05);
+  -o-transform: scale(1.05);
+  transform: scale(1.05);
+}
+
+.blogButton:active {
+  -webkit-transform: scale(1.08);
+  -moz-transform: scale(1.08);
+  -o-transform: scale(1.08);
+  transform: scale(1.08);
+}
+
+.BlogArrowRight {
+  margin-left: 20px;
+}
+
+.blogBig {
+  position: relative;
+}
+
+@media only screen and (max-width: 1320px) {
+  .blogWrapper {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .blogLeft {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .blogRight {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-column-gap: 50px;
+  }
+  /* .blogLeft {
+  } */
+
+  .blogTitle {
+    text-align: center;
+    font-size: 28px;
+  }
+
+  .blogText {
+    text-align: center;
+  }
+  .blogImage {
+    width: 100%;
+  }
+}
+
+@media only screen and (max-width: 1200px) {
+  .infoBarItemTitle {
+    font-size: 24px;
+  }
+  .infoBarItemText {
+    font-size: 18px;
+  }
+  .blogContainer {
+    grid-template-columns: 1fr 1fr;
+    grid-row-gap: 50px;
+  }
+  .infoBarItem:last-child {
+    grid-column: span 2;
+    grid-column-end: -1;
+  }
+}
+
+@media only screen and (max-width: 1200px) {
+  .blogContainer,
+  .blogRight {
+    grid-template-columns: 1fr;
+    grid-row-gap: 50px;
+  }
+  .infoBarItem:last-child {
+    grid-column: span 1;
+  }
+}
+
+@media only screen and (max-width: 670px) {
+  .blogTitle {
+    font-size: 22px;
+  }
+  .infoBarItemTitle {
+    font-size: 24px;
+  }
+
+  .blogText {
+    font-size: 16px;
+  }
+
+  .infoBarItem {
+    width: calc(100% - 40px);
+  }
+}
